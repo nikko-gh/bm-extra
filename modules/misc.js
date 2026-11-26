@@ -14,8 +14,7 @@ export const cssAnchors = {
     identifierArrowIcon: "css-1c83ua",
     identifierTableTitleContainer: "css-y5msm0",
     identifierTableType: "css-1d6fayl",
-    identifierTableTypeButton: "css-1jw0i20",
-    identifierTableTypeButtonOld: "css-dz605m", //Pre-update class. www served both versions during BM's rollout, keep both
+    identifierTableTypeButton: "css-1ll11pf",
     identifierTableTime: "css-1d6fayl",
 }
 
