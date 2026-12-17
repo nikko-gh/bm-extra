@@ -5,3 +5,5 @@ dist/
 #Local release scripts, not part of the extension
 build-release.ps1
 publish-release.ps1
+check-release-zips.py
+check-signed-xpi.py
